@@ -1,0 +1,10 @@
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.DS_Store
+.pytest_cache/
+# MLflow tracking store (recreated by running the notebook or the training script)
+mlruns/
+mlflow.db
+# Real-data check: downloaded at runtime
+data/external/

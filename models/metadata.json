@@ -1,0 +1,28 @@
+{
+  "features": [
+    "region",
+    "plan",
+    "signup_channel",
+    "payment_method",
+    "monthly_price",
+    "tenure_months",
+    "profiles_active",
+    "devices_used",
+    "watch_hours_30d",
+    "watch_hours_prev_30d",
+    "engagement_trend",
+    "days_since_last_watch",
+    "distinct_titles_30d",
+    "completed_series_30d",
+    "originals_share",
+    "payment_failures_90d",
+    "support_contacts_90d",
+    "recent_price_increase",
+    "extra_member_prompt"
+  ],
+  "train_month": "2026-10",
+  "risk_band_thresholds": {
+    "high": 0.13106730179179357,
+    "medium": 0.05795254734737835
+  }
+}
